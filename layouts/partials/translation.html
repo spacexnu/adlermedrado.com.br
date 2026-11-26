@@ -17,7 +17,7 @@
 {{- else if eq $lang "english" -}}
 {{- $label := "Also in English" -}}
 {{- if eq (partial "page-locale.html" $page) "pt-BR" -}}
-{{- $label = "Também em inglês" -}}
+{{- $label = $page.Params.englishTranslationLabel | default "Também em inglês" -}}
 {{- end -}}
 {{- if eq $.format "markdown" -}}
 {{- printf "\n[%s](%s)\n" $label .Permalink -}}

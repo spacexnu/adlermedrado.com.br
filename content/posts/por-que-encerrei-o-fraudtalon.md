@@ -3,6 +3,7 @@ title: "Por que encerrei o FraudTalon"
 date: 2026-12-04T18:34:00-03:00
 languages: ["portuguese"]
 translationKey: "why-i-shut-down-fraudtalon"
+englishTranslationLabel: "Also in English"
 draft: false
 tags: [fraudtalon]
 ---

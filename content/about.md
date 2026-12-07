@@ -6,42 +6,12 @@ layout: "simplepage"
 
 # About Adler
 
-<div class="about-hero">
-  <div class="about-hero__text">
-    <p>I am Adler Medrado — also known as spacexnu.</p>
-    <p class="about-hero__tagline">30+ years of code. Still building.</p>
-    <p>I've been programming since the mid-1990s, with over 20 years of professional software engineering experience.</p>
-    <p>I build secure, reliable systems and believe people should remain sovereign over their own data.</p>
-  </div>
-  <div class="about-hero__photo">
-    <img src="/images/IMG_7191.jpeg" alt="Adler Medrado" loading="lazy" width="320" height="320" />
-  </div>
-</div>
+I’m Adler Medrado aka spacexnu.
 
-## What I do
+I started writing code in the mid-’90s, in BASIC and Turbo Pascal, on the same 386 I used to run my BBS under MS-DOS. Then I learned HTML from printed tutorials, put pages up on GeoCities, and played around with Java applets. I’ve worked in software for over 20 years, mostly on the backend. These days that means distributed systems, payments, and financial infrastructure. The kind of stuff that has to stay up.
 
-- Architect and build distributed systems, payment platforms, and financial infrastructure.
-- Engineer secure, scalable, and reliable backend systems.
-- Build practical AI-powered applications with an emphasis on security, reliability, and data sovereignty.
-- Develop decentralized, privacy-focused, and censorship-resistant technologies.
-- Explore emerging technologies without abandoning proven engineering principles.
+I still like building things myself when it makes sense. I want to know what’s happening under the hood, where my data lives, and what I can run on my own hardware. The tools change fast. Those questions have served me pretty well since the BBS days.
 
-## My journey
+Outside work, I’m finishing a degree in history, keeping in touch with old hacker circles, and tinkering with local AI and small tools of my own. I shut down FraudTalon, a fraud-detection tool I’d been building, in December 2026. I learned a lot from it. I couldn’t find enough people willing to pay for it to cover what it cost to run.
 
-I started programming in the mid-1990s, in the days of MS-DOS, dial-up connections, and bulletin board systems. Back then, I ran my own BBS on a 386 PC running MS-DOS.
-
-Over the years, I've witnessed the rise of the web, the open-source revolution, the emergence of cloud computing, blockchain, and artificial intelligence.
-
-More than three decades later, I'm still writing code, learning, experimenting, and building.
-
-The DIY spirit of those early days still drives me: build it yourself, understand every layer, stay sovereign.
-
-**Technologies change. Engineering principles endure.**
-
-If you want to collaborate or just say hi, head to the [contact page](/contact).
-
-## Currently
-
-- Building [FraudTalon](/tags/fraudtalon/), an AI-powered platform that detects phishing, scams, and online fraud in emails, images, and URLs.
-- Exploring local and cloud AI stacks to keep defenses close to the metal.
-- Finishing a History degree while staying embedded in hacker culture.
+If you want to talk backend systems, reminisce about the old internet, or just say hi, you’ll find me on the [contact page](/contact).
